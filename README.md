@@ -130,17 +130,9 @@ Responsive healthcare management system designed to streamline clinical operatio
 
 ---
 
-## 💼 Open to Opportunities
 
-I am actively seeking roles for **Junior Software Engineer**, **Full-Stack Web Developer**, or **Frontend Engineering Internships**.
 
-📬 Feel free to get in touch via **[Email](mailto:wazihajannat0210@gmail.com)** or **[LinkedIn](https://www.linkedin.com/in/waziha0210)**!
+## 📬 Connect With Me
 
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ramisa0210&show_icons=true&theme=dark" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramisa0210&layout=compact&theme=dark" height="165"/>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/waziha0210)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wazihajannat0210@gmail.com)
